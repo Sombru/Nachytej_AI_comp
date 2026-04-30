@@ -1,0 +1,11 @@
+{
+	"name": "nachytej-ai-comp",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build": "vite build && cp manifest.json content.html content.css icon.png dist/"
+	},
+	"devDependencies": {
+		"vite": "^5.4.0"
+	}
+}

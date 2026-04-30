@@ -1,0 +1,120 @@
+#ext-chat-root {
+	position: fixed;
+	left: 16px;
+	bottom: 16px;
+	width: 280px;
+	max-height: 50vh;
+	background: #111;
+	color: #fff;
+	border: 1px solid #2b2b2b;
+	border-radius: 12px;
+	box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+	font-family: Arial, sans-serif;
+	z-index: 999999;
+	display: flex;
+	flex-direction: column;
+}
+
+#ext-chat-header {
+	padding: 10px 12px;
+	font-size: 14px;
+	font-weight: 600;
+	border-bottom: 1px solid #2b2b2b;
+	background: #161616;
+	border-top-left-radius: 12px;
+	border-top-right-radius: 12px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+#ext-chat-toggle {
+	padding: 4px 8px;
+	border-radius: 6px;
+	border: 1px solid #333;
+	background: #2a2a2a;
+	color: #fff;
+	font-size: 12px;
+	cursor: pointer;
+}
+
+#ext-chat-toggle:hover {
+	background: #343434;
+}
+
+#ext-chat-body {
+	padding: 10px 12px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	overflow: hidden;
+}
+
+#ext-chat-root.ext-chat-collapsed #ext-chat-body {
+	display: none;
+}
+
+#ext-chat-messages {
+	flex: 1;
+	overflow-y: auto;
+	max-height: 50vh;
+	border: 1px solid #222;
+	border-radius: 8px;
+	padding: 8px;
+	background: #0e0e0e;
+	font-size: 12px;
+	line-height: 1.4;
+}
+
+.ext-chat-message {
+	margin-bottom: 8px;
+	white-space: pre-wrap;
+}
+
+.ext-chat-message:last-child {
+	margin-bottom: 0;
+}
+
+.ext-chat-message-user {
+	color: #a7f3d0;
+}
+
+.ext-chat-message-ai {
+	color: #93c5fd;
+}
+
+#ext-chat-form {
+	display: flex;
+	gap: 8px;
+}
+
+#ext-chat-input {
+	flex: 1;
+	padding: 8px 10px;
+	border-radius: 8px;
+	border: 1px solid #333;
+	background: #0f0f0f;
+	color: #fff;
+	font-size: 13px;
+}
+
+#ext-chat-send {
+	padding: 8px 12px;
+	border-radius: 8px;
+	border: 1px solid #333;
+	background: #2e2e2e;
+	color: #fff;
+	font-size: 13px;
+	cursor: pointer;
+}
+
+#ext-chat-send:hover {
+	background: #3a3a3a;
+}
+
+.ext-chat-highlight {
+	outline: 3px solid #ffd166;
+	box-shadow: 0 0 0 3px rgba(255, 209, 102, 0.35);
+	transition: outline 0.15s ease, box-shadow 0.15s ease;
+}

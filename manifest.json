@@ -1,0 +1,28 @@
+{
+  "manifest_version": 2,
+  "name": "Edu page helper chat",
+  "version": "1.0",
+  "permissions": [
+    "activeTab",
+    "https://api.featherless.ai/v1/chat/completions"
+  ],
+  "browser_action": {
+    "default_popup": "popup.html",
+    "default_title": "edupage chat"
+  },
+  "icons": {
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.edupage.org/*"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+	
+  ],
+    "background": {
+    "scripts": ["background.js"]
+  },
+  "web_accessible_resources": ["content.html"]
+}
